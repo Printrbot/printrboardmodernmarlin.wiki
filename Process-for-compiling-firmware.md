@@ -5,10 +5,10 @@
 2. Download Marlin-Config and Install
 [Download Marlin Config here](https://github.com/akaJes/marlin-config/releases)
 
-3 Download and install Git
+3. Download and install Git
 [Download Git here](https://git-scm.com/downloads )
 
-4 Download and install PlatformIO 
+4. Download and install PlatformIO 
 [Download PlatformIO here]((http://docs.platformio.org/en/latest/installation.html#uninstall-pio-core-and-dependent-packages))
 
 Process for Mac:
@@ -21,15 +21,15 @@ Process for Mac:
 5. Open and edit Config files in Marlin-Confir
 [Marlin-Config Visual Guide (Instructables) link](https://www.instructables.com/id/Marlin-config/)
 
-5.1 Create an empty folder on your machine
+5.1. Create an empty folder on your machine
 
-5.2 Open Marlin-Config
+5.2. Open Marlin-Config
 
-5.3 Select Open Folder created ib 5.1 (It will download Marlin if there is no Marlin in the folder)
+5.3. Select Open Folder created ib 5.1 (It will download Marlin if there is no Marlin in the folder)
 
-5.4 In the new Marlin-Config window select upload (Upload the Simple config files from 1.)
+5.4. In the new Marlin-Config window select upload (Upload the Simple config files from 1.)
 
-5.5 Make changes to fit your build mods
+5.5. Make changes to fit your build mods
 [Reference: Printrbot Specs](https://docs.google.com/spreadsheets/d/1FntcZTm4M7FzUf9ej9DEmRYf1LaH76J8TU3VzK3Ox8g/pubhtml):
 [Prusa Calculator](https://www.prusaprinters.org/calculator/) 
 
