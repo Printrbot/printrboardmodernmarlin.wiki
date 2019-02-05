@@ -1,15 +1,19 @@
 1. Download Config Files for your printer
-[Download Config Files here](https://github.com/Printrbot/printrboardmodernmarlin)
-(Very NB for Simple: select the config file for REVF!)
 
-2. Download Marlin-Config and Install
+[Download Config Files here](https://github.com/Printrbot/printrboardmodernmarlin)
+(Very important: for Simple: select the config file for REVF!)
+
+2. Download and install Marlin-Confi
+
 [Download Marlin Config here](https://github.com/akaJes/marlin-config/releases)
 
 3. Download and install Git
+
 [Download Git here](https://git-scm.com/downloads )
 
 4. Download and install PlatformIO 
-[Download PlatformIO here]((http://docs.platformio.org/en/latest/installation.html#uninstall-pio-core-and-dependent-packages))
+
+[Download PlatformIO here](http://docs.platformio.org/en/latest/installation.html#uninstall-pio-core-and-dependent-packages)
 
 Process for Mac:
 - Open Terminal
@@ -19,6 +23,7 @@ Process for Mac:
 - Open Terminal and type: platformio --help to check it's working
 
 5. Open and edit Config files in Marlin-Confir
+
 [Marlin-Config Visual Guide (Instructables) link](https://www.instructables.com/id/Marlin-config/)
 
 5.1. Create an empty folder on your machine
@@ -30,6 +35,7 @@ Process for Mac:
 5.4. In the new Marlin-Config window select upload (Upload the Simple config files from 1.)
 
 5.5. Make changes to fit your build mods
+
 [Reference: Printrbot Specs](https://docs.google.com/spreadsheets/d/1FntcZTm4M7FzUf9ej9DEmRYf1LaH76J8TU3VzK3Ox8g/pubhtml):
 [Prusa Calculator](https://www.prusaprinters.org/calculator/) 
 
@@ -46,7 +52,8 @@ Thats all I could see for now
 6. Select Compile> Teensy20  
 
 If you get a board not recognised the issue is:
-In Platformio.ini file Teensy is defined incorrectly, you need to change 
+In Platformio.ini file (located in folder created for Marlin-Cofig>Marlin>platform.ini) 
+Teensy is defined incorrectly, you need to change 
 board = teensy20pp
 TO 
 board = teensy2pp
