@@ -2,8 +2,9 @@ I have been working to bring Marlin and Klipper firmware to the G2 printrboard.
 
 ## Marlin
 **Status**
-* Marlin bugfix-2.0.x Compiles and programs using Marlin-Config
-* I'm able to connect over terminal and run M43 to get pin status 
+* XYZ Home
+* Fan and Heater Mosfets work but heater mosfet is on by default which is dangerous. Don't mess with this firmware on your printer until its complete.
+
 
 https://github.com/MarlinFirmware/Marlin/issues/13020
 
