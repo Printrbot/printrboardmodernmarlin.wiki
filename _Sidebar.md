@@ -1,1 +1,1 @@
-Printrboard G2
+Printrboard
